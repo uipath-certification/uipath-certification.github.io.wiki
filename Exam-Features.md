@@ -21,7 +21,7 @@
 
 * HTML5
 * CSS
-* JavaScript
+* JavaScript (Cameron)
 * Bootstrap 5
 
 ## API
@@ -29,7 +29,7 @@
 * MEAN Stack
 * MongoDB / Cassandra
 * Express / Spring Boot / Lambda
-* Angular / React / Ember
+* Angular (Kivens) / React (Supreet) / Ember
 * Node
 
 ## Provider
