@@ -1,44 +1,42 @@
 # Exam Features Test Quiz
 
-Goals
+## Goals
 
 * Build confidence
 * Expand knowledge
 * Test skills
 * Provide direction for improvement
 
-Features
+## Features
 
-Display question (One per page)
-Allow you to cheat
-Jump between questions
-Mark question (come back later)
-Grade exam - number correct and percentage
-Time the questions (Block user if too quick)
-Track answer history (new exam object in local storage each time they take the exam)
+* Display question (One per page)
+* Allow you to cheat
+* Jump between questions
+* Mark question (come back later)
+* Grade exam - number correct and percentage
+* Time the questions (Block user if too quick)
+* Track answer history (new exam object in local storage each time they take the exam)
 
-Architecture
+## Architecture
 
-HTML5
-CSS
-JavaScript
-Bootstrap 5
+* HTML5
+* CSS
+* JavaScript
+* Bootstrap 5
 
-API
+## API
 
-MEAN Stack
-MongoDB / Cassandra
-Express / Spring Boot / Lambda
-Angular / React / Ember
-Node
+* MEAN Stack
+* MongoDB / Cassandra
+* Express / Spring Boot / Lambda
+* Angular / React / Ember
+* Node
 
-Provider
+## Provider
 
-Google / Amazon
-
-Authorization / Registration
-
-Facebook / Custom / OAuth
+* Google / Amazon
+* Authorization / Registration
+* Facebook / Custom / OAuth
 
 
 
