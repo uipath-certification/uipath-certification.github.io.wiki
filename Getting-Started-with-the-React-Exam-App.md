@@ -6,6 +6,9 @@ You can find the project files here:
 
 https://github.com/uipath-certification/uipath-certification.github.io/tree/master/react
 
+Get it Working Locally!
+-----------------------
+
 To get this to work on your own machine, just create a React application and in the src folder:
 
 * replace index.js with [this one](https://raw.githubusercontent.com/uipath-certification/uipath-certification.github.io/master/react/src/index.js) on GitHub
